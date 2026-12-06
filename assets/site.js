@@ -4,9 +4,9 @@
    Every page reads from here, so you change things in one place.
    ===================================================================== */
 var SITE = {
-  phoneDisplay: "+91 98XXX XXXXX",        // how the number is shown on the site
-  phone:        "+9198XXXXXXXX",          // same number, no spaces (for tap-to-call)
-  whatsapp:     "9198XXXXXXXX",           // 91 + 10-digit number, digits only
+  phoneDisplay: "+91 9061635028",        // how the number is shown on the site
+  phone:        "+919061635028",          // same number, no spaces (for tap-to-call)
+  whatsapp:     "919061635028",           // 91 + 10-digit number, digits only
   whatsappText: "Hello FIXEDVERSE, I would like to know more.",
   email:        "hello@fixedverse.in",
   address:      "[Building, Street], [Town], Kerala [PIN]",
