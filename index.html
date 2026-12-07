@@ -14,7 +14,7 @@
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/styles.css">
 <script src="assets/site.js"></script>
 <script type="application/ld+json">
@@ -28,41 +28,62 @@
 
   <!-- HERO -->
   <section class="hero">
-    <div class="wrap">
-      <h1>Online tuition, science foundation and business guidance, from one team in Kerala.</h1>
-      <p class="intro">Choosing a tuition class for your child or preparing a project report for the bank? You get clear advice and a real person to talk to.</p>
-      <div class="actions">
-        <a class="btn btn-primary" href="#programs">See upcoming programs</a>
-        <a class="btn btn-line" href="contact.html">Talk to us</a>
+    <div class="wrap hero-grid">
+      <div>
+        <span class="rule"></span>
+        <h1>Learning and enterprise, guided by one team.</h1>
+        <p class="intro">Online tuition, science foundation and business guidance from Kerala. Clear advice, honest fees, and a real person to talk to.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#programs">See upcoming programs</a>
+          <a class="btn btn-line" href="contact.html">Talk to us</a>
+        </div>
+        <p class="hero-foot"><span>Kerala State syllabus</span><span>English and Malayalam</span><span>Free demo class</span></p>
       </div>
-      <p class="hero-foot"><span>Kerala State syllabus</span><span>Classes in English and Malayalam</span><span>Free demo class</span></p>
-    </div>
 
-    <!-- The three segments as solid colour blocks, like the logos -->
-    <div class="band">
-      <a class="blk blk-fixed" href="fixed.html">
-        <span class="plate"><span class="lg lg-fixed" aria-label="FixEd"><i>FIX</i><i>ED</i></span></span>
-        <h3>Build a strong base in science</h3>
-        <p>Entrance foundation for Class 8 to 10, workshops for students, and free lessons on YouTube.</p>
-        <span class="go">Visit FixEd</span>
-      </a>
-      <a class="blk blk-bized" href="bized.html">
-        <span class="plate"><span class="lg lg-bized" aria-label="BizEd"><i>Biz</i><i>Ed</i></span><span class="tagline">THINK | START | GROW</span></span>
-        <h3>Turn your idea into a plan a bank can read</h3>
-        <p>Project reports, pitch decks, Udyam and GST registration help, and scheme documentation.</p>
-        <span class="go">Visit BizEd</span>
-      </a>
-      <a class="blk blk-edfix" href="edfix-academy.html">
-        <span class="plate"><span class="lg lg-edfix" aria-label="EdFix Academy"><span class="w">EdFix</span><span class="a">ACADEMY</span></span></span>
-        <h3>Live online tuition, K2 to K12</h3>
-        <p>Kerala State syllabus classes in small batches, with a free demo class before you enrol.</p>
-        <span class="go">Visit EdFix Academy</span>
-      </a>
+      <nav class="picker" aria-label="Choose a service">
+        <div class="picker-head">What are you looking for?</div>
+        <a class="pick" href="edfix-academy.html"><span><small>EdFix Academy</small><strong>Tuition for my child</strong><span class="d">Live online classes, K2 to Class 12</span></span><span class="chev"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3l5 5-5 5"/></svg></span></a>
+        <a class="pick" href="fixed.html"><span><small>FixEd</small><strong>Science foundation</strong><span class="d">Class 8 to 10, workshops, free lessons</span></span><span class="chev"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3l5 5-5 5"/></svg></span></a>
+        <a class="pick" href="bized.html"><span><small>BizEd</small><strong>Help with my business</strong><span class="d">Project reports, pitch decks, registrations</span></span><span class="chev"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3l5 5-5 5"/></svg></span></a>
+      </nav>
+    </div>
+  </section>
+
+  <!-- THREE SERVICES -->
+  <section class="block">
+    <div class="wrap">
+      <div class="head-row">
+        <h2>Three services, one standard of care</h2>
+        <p class="intro">Each part of FIXEDVERSE has its own specialists. All of them work the same way: plainly, carefully and on time.</p>
+      </div>
+      <div class="services">
+        <article class="svc">
+          <div class="logo-slot"><span class="lg lg-edfix" aria-label="EdFix Academy"><span class="w">EdFix</span><span class="a">ACADEMY</span></span></div>
+          <h3>Online tuition, K2 to Class 12</h3>
+          <p>Live classes on the Kerala State syllabus, in small batches.</p>
+          <ul><li>All main subjects, chapter by chapter</li><li>SSLC and Plus Two preparation</li><li>Monthly progress report for parents</li></ul>
+          <a class="textlink" href="edfix-academy.html">Explore EdFix Academy</a>
+        </article>
+        <article class="svc">
+          <div class="logo-slot"><span class="lg lg-fixed" aria-label="FixEd"><i>FIX</i><i>ED</i></span></div>
+          <h3>Science foundation and workshops</h3>
+          <p>A strong base in science before entrance coaching begins.</p>
+          <ul><li>Foundation course for Class 8 to 10</li><li>Hands-on student workshops</li><li>Free Malayalam lessons on YouTube</li></ul>
+          <a class="textlink" href="fixed.html">Explore FixEd</a>
+        </article>
+        <article class="svc">
+          <div class="logo-slot"><span><span class="lg lg-bized" aria-label="BizEd"><i>Biz</i><i>Ed</i></span><span class="tagline">THINK | START | GROW</span></span></div>
+          <h3>Business guidance and documents</h3>
+          <p>From first idea to bank-ready paperwork.</p>
+          <ul><li>Project reports and pitch decks</li><li>Udyam, GST and FSSAI registration help</li><li>Government scheme documentation</li></ul>
+          <a class="textlink" href="bized.html">Explore BizEd</a>
+        </article>
+      </div>
     </div>
   </section>
 
   <!-- WHAT TO EXPECT -->
-  <section class="block">
+  <section class="block mist">
     <div class="wrap split">
       <div class="stick">
         <h2>What you can expect from us</h2>
@@ -78,7 +99,7 @@
   </section>
 
   <!-- UPCOMING PROGRAMS -->
-  <section class="block mist" id="programs">
+  <section class="block" id="programs">
     <div class="wrap">
       <div class="head-row">
         <h2>Upcoming programs</h2>
@@ -108,7 +129,7 @@
   </section>
 
   <!-- HOW IT WORKS -->
-  <section class="block">
+  <section class="block mist">
     <div class="wrap">
       <div class="head-row"><h2>How to get started</h2></div>
       <ol class="steps across">
@@ -129,7 +150,7 @@
           <p class="intro">Short science, physics and maths lessons in Malayalam for Kerala students, on our channel FixEd. Our motto: “Fix Your Education &amp; Change The World”.</p>
           <div class="actions">
             <a class="btn btn-light" data-link="youtube" href="#">Open the channel</a>
-            <a class="btn btn-line" style="border-color:#fff;color:#fff" href="learn.html">All lessons</a>
+            <a class="btn btn-line" href="learn.html">All lessons</a>
           </div>
         </div>
         <!-- Replace each <a class="vid"> with:
@@ -156,7 +177,7 @@
 
   <!-- CLOSING -->
   <section class="closing">
-    <div class="wrap closing-grid">
+    <div class="wrap"><div class="closing-box">
       <div>
         <h2>Not sure which service fits?</h2>
         <p>Tell us what you need and we will point you to the right place.</p>
@@ -165,7 +186,7 @@
         <a class="btn btn-wa" data-link="whatsapp" data-icon="wa" href="#">Chat on WhatsApp</a>
         <a class="btn btn-light" href="contact.html">Send an enquiry</a>
       </div>
-    </div>
+    </div></div>
   </section>
 
 </main>
